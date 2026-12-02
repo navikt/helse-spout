@@ -1,6 +1,6 @@
 [versions]
 ktor = "3.6.1"
-sykepengerGradlePlugins = "20261129.0010"
+sykepengerGradlePlugins = "20261202.0800"
 
 [libraries]
 ktor-server-auth = { module = "io.ktor:ktor-server-auth", version.ref = "ktor" }
@@ -14,7 +14,7 @@ kafka-clients = "org.apache.kafka:kafka-clients:4.4.0"
 opentelemetry-api = "io.opentelemetry:opentelemetry-api:1.68.0"
 logback-syslog4j = "com.papertrailapp:logback-syslog4j:1.0.0"
 
-sykepengerLibs-logging = "no.nav.sykepenger.libs:logging:20261120.1340"
+sykepengerLibs-logging = "no.nav.sykepenger.libs:logging:20261201.1521"
 
 [bundles]
 ktor-server = [
