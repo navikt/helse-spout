@@ -1,6 +1,6 @@
 [versions]
 ktor = "3.6.2"
-sykepengerGradlePlugins = "20261202.0800"
+sykepengerGradlePlugins = "20261209.1504"
 
 [libraries]
 ktor-server-auth = { module = "io.ktor:ktor-server-auth", version.ref = "ktor" }
